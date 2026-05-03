@@ -1,0 +1,24 @@
+{
+  "DATA": {
+    "https://archive.org/download/ps4-fpkg-collection-english-r/Red%20Dead%20Redemption%202%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.32%5D.pkg": {
+      "region": "USA",
+      "name": "Red Dead Redemption 2",
+      "version": "1.32",
+      "release": "01-01-2023",
+      "size": "100000000000",
+      "min_fw": null,
+      "cover_url": null
+ },
+  {
+  "DATA": {
+    "https://archive.org/download/ps4-fpkg-collection-english-r/Ride%204%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.34%5D.pkg": {
+      "region": "USA",
+      "name": "Ride 4",
+      "version": "1.34",
+      "release": "01-01-2023",
+      "size": "30000000000",
+      "min_fw": null,
+      "cover_url": null
+    }
+  }
+}
